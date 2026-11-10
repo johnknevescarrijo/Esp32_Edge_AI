@@ -5,8 +5,7 @@
 #include <stddef.h>
 #include "freertos/FreeRTOS.h"
 #include "freertos/queue.h"
-
-#define CSI_SUBCARRIER_MAX 256
+#include "config.h"
 
 typedef struct {
     int8_t  csi[CSI_SUBCARRIER_MAX];

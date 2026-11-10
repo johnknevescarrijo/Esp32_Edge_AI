@@ -13,7 +13,8 @@
 #define CSI_QUEUE_LEN       64
 #define CSI_QUEUE_TIMEOUT_MS 100
 
-#define CSI_BUFFER_SIZE     128
+#define CSI_BUFFER_SIZE     256
+#define CSI_SUBCARRIER_MAX  CSI_BUFFER_SIZE
 
 #define MOTION_WINDOW       16
 #define MOTION_THRESHOLD    30.0f
