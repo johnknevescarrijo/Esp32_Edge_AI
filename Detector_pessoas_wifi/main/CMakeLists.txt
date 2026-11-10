@@ -1,0 +1,20 @@
+idf_component_register(
+    SRCS
+        "main.c"
+        "wifi_manager.c"
+        "csi_receiver.c"
+        "motion_detector.c"
+        "filters.c"
+        "serial_protocol.c"
+    INCLUDE_DIRS
+        "."
+    REQUIRES
+        "esp_wifi"
+        "esp_event"
+        "esp_netif"
+        "nvs_flash"
+        "lwip"
+        "esp_timer"
+        "freertos"
+        "log"
+)
